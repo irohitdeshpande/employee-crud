@@ -1,0 +1,91 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Work\\Projects\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{FA814C1C-4848-46E1-B009-E7283564D4B1}|employee-crud-app\\employee-crud-app.csproj|c:\\users\\work\\projects\\employee-crud-app\\pages\\employees\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{FA814C1C-4848-46E1-B009-E7283564D4B1}|employee-crud-app\\employee-crud-app.csproj|solutionrelative:employee-crud-app\\pages\\employees\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FA814C1C-4848-46E1-B009-E7283564D4B1}|employee-crud-app\\employee-crud-app.csproj|c:\\users\\work\\projects\\employee-crud-app\\pages\\employees\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{FA814C1C-4848-46E1-B009-E7283564D4B1}|employee-crud-app\\employee-crud-app.csproj|solutionrelative:employee-crud-app\\pages\\employees\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FA814C1C-4848-46E1-B009-E7283564D4B1}|employee-crud-app\\employee-crud-app.csproj|c:\\users\\work\\projects\\employee-crud-app\\pages\\employees\\learning.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}",
+      "RelativeMoniker": "D:0:0:{FA814C1C-4848-46E1-B009-E7283564D4B1}|employee-crud-app\\employee-crud-app.csproj|solutionrelative:employee-crud-app\\pages\\employees\\learning.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FA814C1C-4848-46E1-B009-E7283564D4B1}|employee-crud-app\\employee-crud-app.csproj|c:\\users\\work\\projects\\employee-crud-app\\pages\\employees\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{FA814C1C-4848-46E1-B009-E7283564D4B1}|employee-crud-app\\employee-crud-app.csproj|solutionrelative:employee-crud-app\\pages\\employees\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FA814C1C-4848-46E1-B009-E7283564D4B1}|employee-crud-app\\employee-crud-app.csproj|c:\\users\\work\\projects\\employee-crud-app\\pages\\employees\\learning.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}|CodeFrame",
+      "RelativeMoniker": "D:0:0:{FA814C1C-4848-46E1-B009-E7283564D4B1}|employee-crud-app\\employee-crud-app.csproj|solutionrelative:employee-crud-app\\pages\\employees\\learning.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}|CodeFrame"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "C:\\Users\\Work\\Projects\\employee-crud-app\\Pages\\Employees\\Delete.cshtml",
+              "RelativeDocumentMoniker": "employee-crud-app\\Pages\\Employees\\Delete.cshtml",
+              "ToolTip": "C:\\Users\\Work\\Projects\\employee-crud-app\\Pages\\Employees\\Delete.cshtml",
+              "RelativeToolTip": "employee-crud-app\\Pages\\Employees\\Delete.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-31T07:04:28.215Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Work\\Projects\\employee-crud-app\\Pages\\Employees\\Index.cshtml",
+              "RelativeDocumentMoniker": "employee-crud-app\\Pages\\Employees\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Work\\Projects\\employee-crud-app\\Pages\\Employees\\Index.cshtml",
+              "RelativeToolTip": "employee-crud-app\\Pages\\Employees\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-31T07:04:19.494Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Learning.sql ",
+              "DocumentMoniker": "C:\\Users\\Work\\Projects\\employee-crud-app\\Pages\\Employees\\Learning.sql",
+              "RelativeDocumentMoniker": "employee-crud-app\\Pages\\Employees\\Learning.sql",
+              "ToolTip": "C:\\Users\\Work\\Projects\\employee-crud-app\\Pages\\Employees\\Learning.sql",
+              "RelativeToolTip": "employee-crud-app\\Pages\\Employees\\Learning.sql",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2025-07-31T07:04:15.932Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\Work\\Projects\\employee-crud-app\\Pages\\Employees\\Edit.cshtml",
+              "RelativeDocumentMoniker": "employee-crud-app\\Pages\\Employees\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\Work\\Projects\\employee-crud-app\\Pages\\Employees\\Edit.cshtml",
+              "RelativeToolTip": "employee-crud-app\\Pages\\Employees\\Edit.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-31T07:04:12.021Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

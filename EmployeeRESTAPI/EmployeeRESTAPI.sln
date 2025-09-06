@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36203.30 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EmployeeRESTAPI", "EmployeeRESTAPI\EmployeeRESTAPI.csproj", "{00764262-BCB2-42A5-9775-7E97851CE4A3}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{00764262-BCB2-42A5-9775-7E97851CE4A3}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{00764262-BCB2-42A5-9775-7E97851CE4A3}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{00764262-BCB2-42A5-9775-7E97851CE4A3}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{00764262-BCB2-42A5-9775-7E97851CE4A3}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {9494BC9B-FD73-4321-AB9B-6B5D0ED661DB}
+	EndGlobalSection
+EndGlobal

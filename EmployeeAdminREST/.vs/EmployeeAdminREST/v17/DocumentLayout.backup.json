@@ -1,0 +1,149 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Work\\Projects\\EmployeeAdminREST\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{6866680A-1E76-4591-A03C-FE1148EB0D72}|EmployeeAdminREST\\EmployeeAdminREST.csproj|c:\\users\\work\\projects\\employeeadminrest\\employeeadminrest\\controllers\\employeescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6866680A-1E76-4591-A03C-FE1148EB0D72}|EmployeeAdminREST\\EmployeeAdminREST.csproj|solutionrelative:employeeadminrest\\controllers\\employeescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6866680A-1E76-4591-A03C-FE1148EB0D72}|EmployeeAdminREST\\EmployeeAdminREST.csproj|c:\\users\\work\\projects\\employeeadminrest\\employeeadminrest\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6866680A-1E76-4591-A03C-FE1148EB0D72}|EmployeeAdminREST\\EmployeeAdminREST.csproj|solutionrelative:employeeadminrest\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6866680A-1E76-4591-A03C-FE1148EB0D72}|EmployeeAdminREST\\EmployeeAdminREST.csproj|c:\\users\\work\\projects\\employeeadminrest\\employeeadminrest\\models\\addemployeedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6866680A-1E76-4591-A03C-FE1148EB0D72}|EmployeeAdminREST\\EmployeeAdminREST.csproj|solutionrelative:employeeadminrest\\models\\addemployeedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6866680A-1E76-4591-A03C-FE1148EB0D72}|EmployeeAdminREST\\EmployeeAdminREST.csproj|c:\\users\\work\\projects\\employeeadminrest\\employeeadminrest\\models\\updateemployeedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6866680A-1E76-4591-A03C-FE1148EB0D72}|EmployeeAdminREST\\EmployeeAdminREST.csproj|solutionrelative:employeeadminrest\\models\\updateemployeedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6866680A-1E76-4591-A03C-FE1148EB0D72}|EmployeeAdminREST\\EmployeeAdminREST.csproj|c:\\users\\work\\projects\\employeeadminrest\\employeeadminrest\\models\\enitites\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6866680A-1E76-4591-A03C-FE1148EB0D72}|EmployeeAdminREST\\EmployeeAdminREST.csproj|solutionrelative:employeeadminrest\\models\\enitites\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6866680A-1E76-4591-A03C-FE1148EB0D72}|EmployeeAdminREST\\EmployeeAdminREST.csproj|c:\\users\\work\\projects\\employeeadminrest\\employeeadminrest\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6866680A-1E76-4591-A03C-FE1148EB0D72}|EmployeeAdminREST\\EmployeeAdminREST.csproj|solutionrelative:employeeadminrest\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6866680A-1E76-4591-A03C-FE1148EB0D72}|EmployeeAdminREST\\EmployeeAdminREST.csproj|c:\\users\\work\\projects\\employeeadminrest\\employeeadminrest\\employeeadminrest.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{6866680A-1E76-4591-A03C-FE1148EB0D72}|EmployeeAdminREST\\EmployeeAdminREST.csproj|solutionrelative:employeeadminrest\\employeeadminrest.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6866680A-1E76-4591-A03C-FE1148EB0D72}|EmployeeAdminREST\\EmployeeAdminREST.csproj|c:\\users\\work\\projects\\employeeadminrest\\employeeadminrest\\migrations\\20250618052014_initialmigration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6866680A-1E76-4591-A03C-FE1148EB0D72}|EmployeeAdminREST\\EmployeeAdminREST.csproj|solutionrelative:employeeadminrest\\migrations\\20250618052014_initialmigration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "UpdateEmployeeDto.cs",
+              "DocumentMoniker": "C:\\Users\\Work\\Projects\\EmployeeAdminREST\\EmployeeAdminREST\\Models\\UpdateEmployeeDto.cs",
+              "RelativeDocumentMoniker": "EmployeeAdminREST\\Models\\UpdateEmployeeDto.cs",
+              "ToolTip": "C:\\Users\\Work\\Projects\\EmployeeAdminREST\\EmployeeAdminREST\\Models\\UpdateEmployeeDto.cs",
+              "RelativeToolTip": "EmployeeAdminREST\\Models\\UpdateEmployeeDto.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAQwAoAAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-18T07:15:29.357Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "AddEmployeeDto.cs",
+              "DocumentMoniker": "C:\\Users\\Work\\Projects\\EmployeeAdminREST\\EmployeeAdminREST\\Models\\AddEmployeeDto.cs",
+              "RelativeDocumentMoniker": "EmployeeAdminREST\\Models\\AddEmployeeDto.cs",
+              "ToolTip": "C:\\Users\\Work\\Projects\\EmployeeAdminREST\\EmployeeAdminREST\\Models\\AddEmployeeDto.cs",
+              "RelativeToolTip": "EmployeeAdminREST\\Models\\AddEmployeeDto.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAqwCcAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-18T06:09:14.775Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "EmployeesController.cs",
+              "DocumentMoniker": "C:\\Users\\Work\\Projects\\EmployeeAdminREST\\EmployeeAdminREST\\Controllers\\EmployeesController.cs",
+              "RelativeDocumentMoniker": "EmployeeAdminREST\\Controllers\\EmployeesController.cs",
+              "ToolTip": "C:\\Users\\Work\\Projects\\EmployeeAdminREST\\EmployeeAdminREST\\Controllers\\EmployeesController.cs",
+              "RelativeToolTip": "EmployeeAdminREST\\Controllers\\EmployeesController.cs",
+              "ViewState": "AgIAADMAAAAAAAAAAAAUwA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-18T05:25:29.256Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "20250618052014_InitialMigration.cs",
+              "DocumentMoniker": "C:\\Users\\Work\\Projects\\EmployeeAdminREST\\EmployeeAdminREST\\Migrations\\20250618052014_InitialMigration.cs",
+              "RelativeDocumentMoniker": "EmployeeAdminREST\\Migrations\\20250618052014_InitialMigration.cs",
+              "ToolTip": "C:\\Users\\Work\\Projects\\EmployeeAdminREST\\EmployeeAdminREST\\Migrations\\20250618052014_InitialMigration.cs",
+              "RelativeToolTip": "EmployeeAdminREST\\Migrations\\20250618052014_InitialMigration.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACAAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-18T05:20:15.04Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Work\\Projects\\EmployeeAdminREST\\EmployeeAdminREST\\Program.cs",
+              "RelativeDocumentMoniker": "EmployeeAdminREST\\Program.cs",
+              "ToolTip": "C:\\Users\\Work\\Projects\\EmployeeAdminREST\\EmployeeAdminREST\\Program.cs",
+              "RelativeToolTip": "EmployeeAdminREST\\Program.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAAAA0AAABOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-18T04:55:42.444Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\Work\\Projects\\EmployeeAdminREST\\EmployeeAdminREST\\Data\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "EmployeeAdminREST\\Data\\ApplicationDbContext.cs",
+              "ToolTip": "C:\\Users\\Work\\Projects\\EmployeeAdminREST\\EmployeeAdminREST\\Data\\ApplicationDbContext.cs",
+              "RelativeToolTip": "EmployeeAdminREST\\Data\\ApplicationDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-18T05:02:07.583Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Employee.cs",
+              "DocumentMoniker": "C:\\Users\\Work\\Projects\\EmployeeAdminREST\\EmployeeAdminREST\\Models\\Enitites\\Employee.cs",
+              "RelativeDocumentMoniker": "EmployeeAdminREST\\Models\\Enitites\\Employee.cs",
+              "ToolTip": "C:\\Users\\Work\\Projects\\EmployeeAdminREST\\EmployeeAdminREST\\Models\\Enitites\\Employee.cs",
+              "RelativeToolTip": "EmployeeAdminREST\\Models\\Enitites\\Employee.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-18T04:57:41.963Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "EmployeeAdminREST.csproj",
+              "DocumentMoniker": "C:\\Users\\Work\\Projects\\EmployeeAdminREST\\EmployeeAdminREST\\EmployeeAdminREST.csproj",
+              "RelativeDocumentMoniker": "EmployeeAdminREST\\EmployeeAdminREST.csproj",
+              "ToolTip": "C:\\Users\\Work\\Projects\\EmployeeAdminREST\\EmployeeAdminREST\\EmployeeAdminREST.csproj",
+              "RelativeToolTip": "EmployeeAdminREST\\EmployeeAdminREST.csproj",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-06-18T04:56:04.969Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
